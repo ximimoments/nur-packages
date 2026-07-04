@@ -23,6 +23,5 @@
   # some-qt5-package = pkgs.libsForQt5.callPackage ./pkgs/some-qt5-package { };
   # ...
 
-  # Tu paquete katifetch expuesto para ser construido
-  katifetch = pkgs.callPackage ./pkgs/katifetch { };
+  katifetch = pkgs.callPackage ./pkgs/katifetch/package.nix { };
 }
